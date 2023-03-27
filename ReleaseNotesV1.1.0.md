@@ -1,4 +1,4 @@
-### Important Notes about version updating to 1.1.0
+### Important Notes about updating to version 1.1.0
 
 Starting in v1.1.0 the default behavior changes to a per-site mode.  This greatly improves privacy by reducing browser fingerprint uniqueness.
 
